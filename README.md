@@ -7,7 +7,7 @@ This repository serves as the official record for my portfolio website.
 Skills
 -Graphic Design (Canva)
 -UI/UX Mockups (Figma)
--Executive Assistance
+-Administrative Assistance
 -Documentation & Research
 
 This is the portfolio for my ISELEC1 final exam.
